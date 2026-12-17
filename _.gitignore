@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+soc_out/
+case*/
+output/
+*.mmdb
+.venv/

@@ -1,0 +1,90 @@
+2026-12-16 02:10:06 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: root Source Network Address: 91.214.124.77
+2026-12-16 02:10:13 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: administrator Source Network Address: 91.214.124.77
+2026-12-16 02:10:25 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: sara Source Network Address: 91.214.124.77
+2026-12-16 02:10:34 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: admin Source Network Address: 91.214.124.77
+2026-12-16 02:10:45 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: sara Source Network Address: 91.214.124.77
+2026-12-16 02:11:00 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: karim Source Network Address: 91.214.124.77
+2026-12-16 02:11:12 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: backup Source Network Address: 91.214.124.77
+2026-12-16 02:11:22 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: backup Source Network Address: 91.214.124.77
+2026-12-16 02:11:36 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: sara Source Network Address: 91.214.124.77
+2026-12-16 02:11:46 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: administrator Source Network Address: 91.214.124.77
+2026-12-16 02:11:51 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: root Source Network Address: 91.214.124.77
+2026-12-16 02:12:05 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: administrator Source Network Address: 91.214.124.77
+2026-12-16 02:12:20 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: backup Source Network Address: 91.214.124.77
+2026-12-16 02:12:29 Computer=DC01 EventID=4625 Logon failure: An account failed to log on. Account Name: karim Source Network Address: 91.214.124.77
+2026-12-16 02:12:49 Computer=DC01 EventID=4624 Logon successful. Account Name: administrator Source Network Address: 91.214.124.77
+2026-12-16 02:15:49 Computer=DC01 EventID=4688 Account Name: administrator Process: powershell.exe -nop -w hidden -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQA
+2026-12-16 02:16:49 Computer=DC01 EventID=4720 A user account was created. Account Name: svc_update
+2026-12-16 02:17:49 Computer=DC01 EventID=4732 A member was added to a security-enabled local group Administrators Account Name: svc_update
+2026-12-16 02:19:49 Computer=DC01 EventID=1102 The audit log was cleared. Account Name: administrator
+2026-12-16 09:00:17 Computer=WS-03 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.38
+2026-12-16 09:06:38 Computer=WS-01 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.12
+2026-12-16 09:07:39 Computer=WS-04 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.28
+2026-12-16 09:07:53 Computer=WS-01 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.11
+2026-12-16 09:08:54 Computer=WS-02 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.16
+2026-12-16 09:10:13 Computer=WS-04 EventID=4624 Logon successful. Account Name: mona Source Network Address: 10.0.0.37
+2026-12-16 09:17:59 Computer=WS-04 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.39
+2026-12-16 09:18:12 Computer=WS-01 EventID=4624 Logon successful. Account Name: mona Source Network Address: 10.0.0.34
+2026-12-16 09:22:57 Computer=WS-03 EventID=4624 Logon successful. Account Name: mona Source Network Address: 10.0.0.21
+2026-12-16 09:23:11 Computer=WS-03 EventID=4624 Logon successful. Account Name: karim Source Network Address: 10.0.0.26
+2026-12-16 09:24:06 Computer=WS-01 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.26
+2026-12-16 09:35:36 Computer=WS-04 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.13
+2026-12-16 09:37:04 Computer=WS-02 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.28
+2026-12-16 09:38:28 Computer=WS-03 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.33
+2026-12-16 09:43:43 Computer=WS-01 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.37
+2026-12-16 09:44:30 Computer=WS-02 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.40
+2026-12-16 09:51:00 Computer=WS-04 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.35
+2026-12-16 10:08:31 Computer=WS-01 EventID=4624 Logon successful. Account Name: karim Source Network Address: 10.0.0.32
+2026-12-16 10:14:13 Computer=WS-03 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.10
+2026-12-16 10:15:00 Computer=WS-02 EventID=4625 Logon failure: An account failed to log on. Account Name: sara Source Network Address: 10.0.0.22
+2026-12-16 10:18:19 Computer=WS-02 EventID=4624 Logon successful. Account Name: mona Source Network Address: 10.0.0.33
+2026-12-16 10:37:10 Computer=WS-02 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.31
+2026-12-16 10:48:58 Computer=WS-01 EventID=4624 Logon successful. Account Name: mona Source Network Address: 10.0.0.12
+2026-12-16 10:52:37 Computer=WS-02 EventID=4624 Logon successful. Account Name: karim Source Network Address: 10.0.0.14
+2026-12-16 10:59:40 Computer=WS-04 EventID=4624 Logon successful. Account Name: karim Source Network Address: 10.0.0.10
+2026-12-16 11:03:20 Computer=WS-03 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.16
+2026-12-16 11:10:15 Computer=WS-03 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.23
+2026-12-16 11:17:26 Computer=WS-02 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.11
+2026-12-16 11:39:21 Computer=WS-04 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.34
+2026-12-16 11:49:24 Computer=WS-04 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.24
+2026-12-16 12:03:44 Computer=WS-01 EventID=4624 Logon successful. Account Name: karim Source Network Address: 10.0.0.10
+2026-12-16 12:16:07 Computer=WS-04 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.16
+2026-12-16 12:18:56 Computer=WS-01 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.23
+2026-12-16 12:48:19 Computer=WS-01 EventID=4624 Logon successful. Account Name: mona Source Network Address: 10.0.0.27
+2026-12-16 12:51:41 Computer=WS-02 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.29
+2026-12-16 12:51:55 Computer=WS-04 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.24
+2026-12-16 12:56:53 Computer=WS-01 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.26
+2026-12-16 12:57:20 Computer=WS-02 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.26
+2026-12-16 13:05:35 Computer=WS-01 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.18
+2026-12-16 13:09:11 Computer=WS-02 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.24
+2026-12-16 13:20:12 Computer=WS-04 EventID=4624 Logon successful. Account Name: mona Source Network Address: 10.0.0.30
+2026-12-16 13:20:54 Computer=WS-02 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.15
+2026-12-16 13:26:11 Computer=WS-02 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.17
+2026-12-16 13:42:59 Computer=WS-03 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.20
+2026-12-16 13:52:08 Computer=WS-03 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.14
+2026-12-16 13:54:08 Computer=WS-02 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.30
+2026-12-16 14:06:40 Computer=WS-04 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.12
+2026-12-16 14:08:41 Computer=WS-01 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.11
+2026-12-16 14:18:29 Computer=WS-04 EventID=4624 Logon successful. Account Name: mona Source Network Address: 10.0.0.36
+2026-12-16 14:22:12 Computer=WS-03 EventID=4624 Logon successful. Account Name: karim Source Network Address: 10.0.0.12
+2026-12-16 14:24:27 Computer=WS-02 EventID=4624 Logon successful. Account Name: mona Source Network Address: 10.0.0.22
+2026-12-16 14:25:15 Computer=WS-03 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.21
+2026-12-16 14:27:07 Computer=WS-04 EventID=4624 Logon successful. Account Name: karim Source Network Address: 10.0.0.33
+2026-12-16 14:39:05 Computer=WS-03 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.23
+2026-12-16 14:47:39 Computer=WS-02 EventID=4624 Logon successful. Account Name: mona Source Network Address: 10.0.0.34
+2026-12-16 14:57:07 Computer=WS-04 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.18
+2026-12-16 15:02:25 Computer=WS-01 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.28
+2026-12-16 15:14:19 Computer=WS-02 EventID=4624 Logon successful. Account Name: karim Source Network Address: 10.0.0.12
+2026-12-16 15:24:32 Computer=WS-03 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.29
+2026-12-16 15:28:14 Computer=WS-03 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.10
+2026-12-16 15:35:39 Computer=WS-03 EventID=4624 Logon successful. Account Name: karim Source Network Address: 10.0.0.22
+2026-12-16 15:51:32 Computer=WS-02 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.13
+2026-12-16 15:54:56 Computer=WS-04 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.40
+2026-12-16 16:01:57 Computer=WS-04 EventID=4624 Logon successful. Account Name: omar Source Network Address: 10.0.0.19
+2026-12-16 16:13:18 Computer=WS-01 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.40
+2026-12-16 16:18:26 Computer=WS-04 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.28
+2026-12-16 16:36:28 Computer=WS-02 EventID=4624 Logon successful. Account Name: karim Source Network Address: 10.0.0.28
+2026-12-16 16:38:00 Computer=WS-03 EventID=4624 Logon successful. Account Name: karim Source Network Address: 10.0.0.14
+2026-12-16 16:43:21 Computer=WS-04 EventID=4624 Logon successful. Account Name: sara Source Network Address: 10.0.0.38
+2026-12-16 16:52:07 Computer=WS-02 EventID=4624 Logon successful. Account Name: mona Source Network Address: 10.0.0.32
+2026-12-16 16:54:58 Computer=WS-04 EventID=4624 Logon successful. Account Name: ahmed Source Network Address: 10.0.0.22
