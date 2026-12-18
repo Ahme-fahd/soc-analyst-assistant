@@ -38,8 +38,9 @@ Get-WinEvent -FilterHashtable @{LogName='Security';Id=4624,4625} | Select TimeCr
 ## Quick start
 ## Example output
 
-![Report timeline](screenshots/Timeline.png)
-![Report containment](screenshots/containment(2).png)
+![Report containment](screenshots/Containment.png)
+![Report timeline](screenshots/اسم-time-line.png)
+![Report verdict](screenshots/verdict.png)
 ```bash
 git clone https://github.com/Ahme-fahd/soc-analyst-assistant.git
 cd soc-analyst-assistant
